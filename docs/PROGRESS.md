@@ -89,3 +89,9 @@ npm run typecheck, npm run lint, npm test(18개 파일·193개), npm run build �
 사용자 요청에 따라 프로젝트의 소개·목표·검증 문구를 제품과 기술 설명 중심으로 정리했다. 기술적 해결 과정 문서는 TECHNICAL-NOTES.md로 이름을 변경하고 README와 진행 기록의 참조를 갱신했다. 이전 로컬 테스트 데이터 변경은 보존했다.
 
 관련 표현 재검색 및 문서 링크 대상 확인, npm run typecheck, npm run lint, npm test(18개 파일·193개), npm run build 통과. 커밋·푸시·배포는 하지 않았다.
+
+## 사이드바 체크 아이콘 정렬 수정 (2026-12-07)
+
+왼쪽 로그 레벨 체크란에 inline-flex 중앙 정렬과 line-height: 1을 적용해 체크 문자가 아래로 치우치는 원인을 수정했다. 체크란 크기와 선택 동작은 유지하고 축소를 방지했다. 로그 파싱·원본 데이터 처리 변경은 없다.
+
+npm run typecheck, npm run lint, npm test(18개 파일·193개), npm run build 및 git diff --check 통과. 실제 브라우저에서의 시각 확인은 미실행이며 다음 확인 항목으로 남긴다. 새 Phase는 추가하지 않았다. 커밋·푸시·배포는 하지 않았다.
